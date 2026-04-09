@@ -10,5 +10,6 @@ public class sum {
     b = ankan.nextInt();
     sum = a + b;
     System.out.println("Sum is: " + sum);
+    System.out.print("everything is working");
   }
 }
